@@ -1,0 +1,13 @@
+pandas
+numpy
+ipykernel
+scikit-learn
+xgboost
+joblib
+torch
+transformers
+streamlit
+uvicorn
+pydantic
+fastapi
+requests
